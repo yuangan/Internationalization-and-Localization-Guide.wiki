@@ -1,6 +1,6 @@
 # About Internationalization and Localization
 # 关于国际化和本地化
->Note: This document was previously titled Internationalization Programming Topics.
+>Note: This document was previously titled _Internationalization Programming Topics_.
 
 >注意：本条之前以国际化编程为题
 
