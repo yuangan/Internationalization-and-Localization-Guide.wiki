@@ -1,1 +1,1 @@
-Welcome to the Internationalization-and-Localization-Guide wiki!
+### 关于国际化和本地化
