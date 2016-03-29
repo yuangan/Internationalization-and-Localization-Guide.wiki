@@ -10,7 +10,6 @@ Localization is the process of translating your app into multiple languages. But
 
 The App Store is available in over 150 different countries, and internationalizing your app is the first step to reach this global market. Using iTunes Connect, you specify whether your app is available in all territories or specific territories. Then you customize your app for each target market that you want to support. Users in other countries want to use your app in a language they understand and see dates, times, and numbers in familiar, regional formats.
     
-苹果的应用商店在超过150个不同的国家都是可使用的，所以国际化你的应用是占领这个全球市场的第一步。使用iTunes Connect服务，你可以具体说明你的应用是否在所有的地区或特殊的地区可用。然后你可以为你想支持的每个目标市场定做你的应用。在其他国家的用户想在他们能理解语言并使用熟悉的日期、时间和数字格式的条件下使用你的应用。
+苹果的应用商店在超过150个不同的国家都是可使用的，所以国际化你的应用是占领这个全球市场的第一步。使用iTunes Connect服务，你可以具体说明你的应用是否在所有的地区或特殊的地区可用。然后你可以为你想支持的每个目标市场定做你的应用。在其他国家的用户想在他们能理解语言并在熟悉的日期、时间和数字格式的环境下使用你的应用。
 
- 
-
+ https://developer.apple.com/library/tvos/documentation/MacOSX/Conceptual/BPInternational/Art/internationalization_intro_2x.png
