@@ -1,5 +1,5 @@
-### About Internationalization and Localization
-### 关于国际化和本地化
+# About Internationalization and Localization
+# 关于国际化和本地化
 >Note: This document was previously titled Internationalization Programming Topics.
 
 >注意：本条之前以国际化编程为题
@@ -13,3 +13,10 @@ The App Store is available in over 150 different countries, and internationalizi
 苹果的应用商店在超过150个不同的国家都是可使用的，所以国际化你的应用是占领这个全球市场的第一步。使用iTunes Connect服务，你可以具体说明你的应用是否在所有的地区或特殊的地区可用。然后你可以为你想支持的每个目标市场定做你的应用。在其他国家的用户想在他们能理解语言并在熟悉的日期、时间和数字格式的环境下使用你的应用。
 
  ![Internationalization](https://raw.githubusercontent.com/yuangan/Internationalization-and-Localization-Guide/master/internationalization_intro_2x.png)
+
+###  At a Glance
+### 概况
+Xcode supports incremental localization of your project. First you internationalize your user interface and code during development. Then you test your app using pseudolocalizations and different region settings. When you are ready to localize your app, you export the localizable text using standard file formats and submit them to a localization team for translation into multiple languages. While you are waiting for these translations, you can continue developing your app and perform additional localization steps yourself—perhaps add language-specific audio and image files to your project. Then import the localizations into your project and thoroughly test your app in each supported language and region. During the next iteration of your app, you only translate changes and add additional languages.
+
+Xcode支持你的项目递增的本地化。首先，在开发过程中你需要国际化你的用户界面和代码。然后你需要使用伪本土化和不同的区域背景去测试你的应用。当你准备本土化你的应用时，你需要使用标准文件格式输出本地化的文本并且提交给一个本土化团队将其翻译成多国语言。在翻译的过程中，你可以继续开发你的应用并做额外的本土化步骤，比如（很可能是你自己）增加特定语言的声音和图像文件到你的工程中。然后导入本土化文本到你的工程中并在每种支持的语言和区域彻底测试你的应用。在你的应用下一个版本中，你只需要翻译改变的内容并增加更多的相关语言的文本。
+
