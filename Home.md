@@ -20,3 +20,4 @@ Xcode supports incremental localization of your project. First you international
 
 Xcode支持你的项目递增的本地化。首先，在开发过程中你需要国际化你的用户界面和代码。然后你需要使用伪本土化和不同的区域背景去测试你的应用。当你准备本土化你的应用时，你需要使用标准文件格式输出本地化的文本并且提交给一个本土化团队将其翻译成多国语言。在翻译的过程中，你可以继续开发你的应用并做额外的本土化步骤，比如（很可能是你自己）增加特定语言的声音和图像文件到你的工程中。然后导入本土化文本到你的工程中并在每种支持的语言和区域彻底测试你的应用。在你的应用下一个版本中，你只需要翻译改变的内容并增加更多的相关语言的文本。
 
+ ![Internationalization](https://raw.githubusercontent.com/yuangan/Internationalization-and-Localization-Guide/master/internationalization_intro_2x.png)
