@@ -157,13 +157,23 @@ The following documents provide more information about related topics:
 
 
 Before you submit your localized app to the App Store or Mac App Store, add territories and localize your metadata using iTunes Connect:
+
 •Viewing and Changing Your App’s Metadata in iTunes Connect Developer Guide
 
 •Displaying on the Store in More Than One Language (Optional) in iTunes Connect Developer Guide
 
 下列文本提供了相关主题的更多信息：
+
 •Xcode Overview 描述了Xcode的特性并包含其他Xcode参考资料的链接。
+
 •Data Formatting Guide 描述了如何根据用户的地区设置展现和解释日历和数值数据
+
 •Date and Time Programming Guide 描述了如何在全世界根据不同的日历和使用时间区域管理日期和时间
+
 •Internationalization and Localization for OS X 提供了解释国际化和本地化方法及APIs的代码样例
+
 在你上传你本土化后的应用到应用商店或Mac应用商店之前，使用iTunes连接增加你的领土和元数据的本地化：
+
+•Viewing and Changing Your App’s Metadata in iTunes Connect Developer Guide
+
+•Displaying on the Store in More Than One Language (Optional) in iTunes Connect Developer Guide
