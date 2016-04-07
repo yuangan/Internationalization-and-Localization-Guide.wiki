@@ -79,7 +79,7 @@ Export and import the localizations using standard file formats.
 
 •Perform additional localization steps yourself.
 使用标准文件格式导入和导出本地化
-•
+•在用户界面锁定视图
 •
 
 Xcode doesn’t translate text for you. For links to third-party localization vendors, see Build Apps for the World.
