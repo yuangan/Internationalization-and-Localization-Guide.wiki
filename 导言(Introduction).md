@@ -97,5 +97,8 @@ Xcode doesn’t translate text for you. For links to third-party localization ve
 Xcode不为你翻译文本。链接到第三方本土化供应商，领会为世界开发应用。
 
 
-Related Chapter: Localizing Your App
+>Related Chapter: Localizing Your App
+
+>相关章节：本地化你的应用
+
 
