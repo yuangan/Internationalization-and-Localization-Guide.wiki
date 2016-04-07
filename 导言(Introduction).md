@@ -49,11 +49,17 @@ Prepare your app for localization by separating language and locale differences 
 •If the app supports right-to-left languages, mirror the user interface and change the text direction as needed.
 
 可能你的应用通过从用户界面和代码的其余部分区分语言和语言环境的差异来实现本土化。
+
 •使用Base Internationalization从你的.storyboard和.xib文件中分离出面向用户的文本。
+
 •在界面开发过程中使用自动布局，那么视图会适应本土化的文本。
+
 •从你的代码中分离出其他面向用户的文本。
+
 •使用标准APIs去处理各种复杂的书写系统和本土格式。
+
 •在格式化、排序、搜索和解析数据时坚持用户的设置。
+
 •如果这个应用支持从右到左的语言习惯，根据需要镜化用户界面并改变文本方向。
 
 >Related Chapter: Internationalizing the User Interface, Internationalizing Your Code, Formatting Data Using the Locale Settings, Supporting Right-to-Left Languages
@@ -72,7 +78,9 @@ Export and import the localizations using standard file formats.
 •Import the localization files and confirm the changes.
 
 •Perform additional localization steps yourself.
-
+使用标准文件格式导入和导出本地化
+•
+•
 
 Xcode doesn’t translate text for you. For links to third-party localization vendors, see Build Apps for the World.
 
