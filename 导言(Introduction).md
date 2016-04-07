@@ -101,4 +101,45 @@ Xcode不为你翻译文本。链接到第三方本土化供应商，领会为世
 
 >相关章节：本地化你的应用
 
+###Test Your App
+###测试你的应用
+Test your internationalized app, using a variety of techniques, during development and after localization.
+
+Before you localize your app:
+
+•In Interface Builder, preview the user interface using pseudolanguages.
+
+•Run the app using different pseudolanguages.
+
+在开发和本地化后使用各种各样的方式测试你国际化之后的应用。
+
+在你本地化你的应用之前:
+
+•在开发者界面，使用伪语言预览用户界面。
+
+•使用不同的伪语言运行应用
+
+After you import localizations:
+
+•In Interface Builder, preview the localizations.
+
+•Run the app with options that detect non-localized text.
+
+•Run the app using all supported languages and regions.
+
+•Ask native-language speakers to test the app. 
+
+在你导入本地化文件后：
+
+•在开发者界面，预览本地化效果。
+
+•选择查看非本地化的文本运行应用
+
+•利用所有支持的语言和地区运行应用
+
+•请求本地语言使用者测试你的应用
+
+>Related Chapter: Internationalizing the User Interface, Testing Your Internationalized App
+
+>相关章节：国际化用户界面，测试你国际化后的应用
 
