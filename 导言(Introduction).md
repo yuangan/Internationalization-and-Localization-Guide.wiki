@@ -178,4 +178,4 @@ Before you submit your localized app to the App Store or Mac App Store, add terr
 
 •Displaying on the Store in More Than One Language (Optional) in iTunes Connect Developer Guide
 
-                         [next](https://github.com/yuangan/Internationalization-and-Localization-Guide/wiki/%E5%AE%A1%E6%9F%A5%E8%AF%AD%E8%A8%80%E5%92%8C%E5%9C%B0%E5%8C%BA%E8%AE%BE%E7%BD%AE(Reviewing-Language-and-Region-Settings))
+[next](https://github.com/yuangan/Internationalization-and-Localization-Guide/wiki/%E5%AE%A1%E6%9F%A5%E8%AF%AD%E8%A8%80%E5%92%8C%E5%9C%B0%E5%8C%BA%E8%AE%BE%E7%BD%AE(Reviewing-Language-and-Region-Settings))
