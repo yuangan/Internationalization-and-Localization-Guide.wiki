@@ -21,3 +21,62 @@ Xcode supports incremental localization of your project. First you international
 Xcode支持你的项目递增的本地化。首先，在开发过程中你需要国际化你的用户界面和代码。然后你需要使用伪本土化和不同的区域背景去测试你的应用。当你准备本土化你的应用时，你需要使用标准文件格式输出本地化的文本并且提交给一个本土化团队将其翻译成多国语言。在翻译的过程中，你可以继续开发你的应用并做额外的本土化步骤，比如（很可能是你自己）增加特定语言的声音和图像文件到你的工程中。然后导入本土化文本到你的工程中并在每种支持的语言和区域彻底测试你的应用。在你的应用下一个版本中，你只需要翻译改变的内容并增加更多的相关语言的文本。
 
  ![Localization](https://raw.githubusercontent.com/yuangan/Internationalization-and-Localization-Guide/master/localization_process_2x.png)
+
+###Learn About Language and Region Settings
+###有关语言和地区设置的学习
+
+Start by familiarizing yourself with the language and region settings available to the user.
+
+通过了解对用户提供的语言和区域设置开始。
+
+>Related Chapter: Reviewing Language and Region Settings
+
+>相关章节：审查语言和地区设置
+
+###Internationalize Your App
+###国际化你的应用
+Prepare your app for localization by separating language and locale differences from the rest of your user interface and code.
+•Use base internationalization to separate user-facing text from your .storyboard and .xib files.
+
+•In Interface Builder, use Auto Layout so views adjust to the localized text.
+
+•Separate other user-facing text from your code.
+
+•Use standard APIs to handle the complexity of different writing systems and locale formats.
+
+•Adhere to the user’s settings when formatting, sorting, searching, and parsing data.
+
+•If the app supports right-to-left languages, mirror the user interface and change the text direction as needed.
+
+可能你的应用通过从用户界面和代码的其余部分区分语言和语言环境的差异来实现本土化。
+•使用Base Internationalization从你的.storyboard和.xib文件中分离出面向用户的文本。
+•在界面开发过程中使用自动布局，那么视图会适应本土化的文本。
+•从你的代码中分离出其他面向用户的文本。
+•使用标准APIs去处理各种复杂的书写系统和本土格式。
+•在格式化、排序、搜索和解析数据时坚持用户的设置。
+•如果这个应用支持从右到左的语言习惯，根据需要镜化用户界面并改变文本方向。
+
+>Related Chapter: Internationalizing the User Interface, Internationalizing Your Code, Formatting Data Using the Locale Settings, Supporting Right-to-Left Languages
+
+>相关章节：国际化用户界面，国际化你的代码，使用本地设置格式化数据，支持从右向左的语言
+
+###Localize Your App
+###本土化你的应用
+Export and import the localizations using standard file formats.
+•Lock views in the user interface.
+
+•Export the localizations.
+
+•Submit the exported files to translators.
+
+•Import the localization files and confirm the changes.
+
+•Perform additional localization steps yourself.
+
+
+Xcode doesn’t translate text for you. For links to third-party localization vendors, see Build Apps for the World.
+
+
+
+Related Chapter: Localizing Your App
+
