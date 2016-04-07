@@ -69,6 +69,7 @@ Prepare your app for localization by separating language and locale differences 
 ###Localize Your App
 ###本土化你的应用
 Export and import the localizations using standard file formats.
+
 •Lock views in the user interface.
 
 •Export the localizations.
@@ -78,12 +79,22 @@ Export and import the localizations using standard file formats.
 •Import the localization files and confirm the changes.
 
 •Perform additional localization steps yourself.
-使用标准文件格式导入和导出本地化
-•在用户界面锁定视图
-•
 
 Xcode doesn’t translate text for you. For links to third-party localization vendors, see Build Apps for the World.
 
+使用标准文件格式导入和导出本地化。
+
+•在用户界面锁定视图。
+
+•导出本地化文件。
+
+•将导出的文件提交给翻译员。
+
+•导入本地化文件并验证改变的地方。
+
+•自己执行额外本地化步骤。
+
+Xcode不为你翻译文本。链接到第三方本土化供应商，领会为世界开发应用。
 
 
 Related Chapter: Localizing Your App
