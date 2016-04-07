@@ -143,3 +143,25 @@ After you import localizations:
 
 >相关章节：国际化用户界面，测试你国际化后的应用
 
+###See Also
+###另请参阅
+The following documents provide more information about related topics:
+
+•Xcode Overview describes Xcode features and contains links to other Xcode books.
+
+•Data Formatting Guide describes how to present and interpret calendrical and numerical data according to the user’s region settings.
+
+•Date and Time Programming Guide describes how to manage dates and times according to different calendars and time zones in use around the world.
+
+•Internationalization and Localization for OS X provides code samples that illustrate internationalization and localization techniques and APIs.
+
+
+Before you submit your localized app to the App Store or Mac App Store, add territories and localize your metadata using iTunes Connect:
+•Viewing and Changing Your App’s Metadata in iTunes Connect Developer Guide
+
+•Displaying on the Store in More Than One Language (Optional) in iTunes Connect Developer Guide
+
+下列文本提供了相关主题的更多信息：
+
+•
+•
